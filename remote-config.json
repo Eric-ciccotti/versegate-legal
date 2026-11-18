@@ -1,0 +1,12 @@
+{
+  "paywallHeadline": "How Your 7-Day Free Trial Works",
+  "paywallSubheadline": "0.00 due today. Put Scripture before scrolling and reclaim your peace.",
+  "trialDurationDays": 7,
+  "closeButtonDelaySeconds": 2.5,
+  "enableExitOfferOnClose": true,
+  "exitOfferDiscountPercent": 50,
+  "exitOfferHeadline": "Wait — Start Your Walk Today for 50% Off",
+  "exitOfferSubheadline": "One-time Day-0 Founding Covenant offer. Instant full access without trial.",
+  "defaultSelectedPlan": "annual_trial",
+  "refundControlPreferNoRefund": true
+}
