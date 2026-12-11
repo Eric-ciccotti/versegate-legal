@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eric-ciccotti.github.io/versegate-legal/sitemap.xml
