@@ -2,10 +2,10 @@
   "paywallHeadline": "How Your 7-Day Free Trial Works",
   "paywallSubheadline": "0.00 due today. Put Scripture before scrolling and reclaim your peace.",
   "trialDurationDays": 7,
-  "closeButtonDelaySeconds": 0.0,
+  "closeButtonDelaySeconds": 2.5,
   "enableExitOfferOnClose": true,
   "exitOfferDiscountPercent": 50,
-  "exitOfferHeadline": "If the price held you back…",
+  "exitOfferHeadline": "If the price held you back\u2026",
   "exitOfferSubheadline": "We set aside a 50% off fraternal rate for you.",
   "defaultSelectedPlan": "annual_trial",
   "refundControlPreferNoRefund": true
